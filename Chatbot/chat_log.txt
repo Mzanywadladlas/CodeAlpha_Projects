@@ -6,3 +6,22 @@
 [2026-02-18 09:02:20] Bot: I'm doing great! Thanks for asking.
 [2026-02-18 09:02:26] You: bye
 [2026-02-18 09:02:26] Bot: Goodbye! Have a nice day.
+[2026-02-20 14:45:00] You: hi
+[2026-02-20 14:45:00] Bot: Hello! How can I help you?
+[2026-02-20 14:45:08] You: what is your name
+[2026-02-20 14:45:08] Bot: I don't understand. Type 'help'.
+[2026-02-20 14:45:17] You: what is your name?
+[2026-02-20 14:45:17] Bot: I am CodeAlpha Bot.
+[2026-02-20 14:45:27] You: help
+[2026-02-20 14:45:27] Bot: 
+I can:
+1. Tell a joke (type: joke)
+2. Explain chatbots (type: chatbot)
+3. Exit (type: exit)
+
+[2026-02-20 14:45:34] You: joke
+[2026-02-20 14:45:35] Bot: What did celery say when he broke up with his girlfriend? - She wasn't right for me, so I really don't carrot all.
+[2026-02-20 14:45:49] You: 3
+[2026-02-20 14:45:49] Bot: I don't understand. Type 'help'.
+[2026-02-20 14:45:54] You: exit
+[2026-02-20 14:45:54] Bot: Goodbye 👋

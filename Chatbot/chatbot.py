@@ -1,29 +1,25 @@
 # chatbot.py
 # ------------------------------
-# Import library used to call APIs
-
 import requests
- 
+from datetime import datetime
+
+# Function: write to chat log
+def log_message(sender, message):
+    timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    with open("chat_log.txt", "a", encoding="utf-8") as file:
+        file.write(f"[{timestamp}] {sender}: {message}\n")
+
 # Function: get joke from internet API
 def get_joke():
     url = "https://official-joke-api.appspot.com/random_joke"
- 
-    # Send request to API
     response = requests.get(url)
- 
-    # Convert API response into Python dictionary
     data = response.json()
- 
-    # Combine setup + punchline
     return data["setup"] + " - " + data["punchline"]
- 
- 
+
 # Function: chatbot replies
 def chatbot_response(user_input):
- 
     user_input = user_input.lower()
- 
-    # Basic responses
+
     if user_input == "help":
         return """
 I can:
@@ -31,13 +27,13 @@ I can:
 2. Explain chatbots (type: chatbot)
 3. Exit (type: exit)
 """
- 
+
     elif user_input == "chatbot":
         return "A chatbot is a program that talks with users using text or voice."
- 
+
     elif user_input == "joke":
-        return get_joke()   # API CALL HERE
- 
+        return get_joke()
+
     elif user_input == "hi":
         return "Hello! How can I help you?"
     
@@ -46,27 +42,34 @@ I can:
     
     elif user_input == "what is your name?":
         return "I am CodeAlpha Bot."
- 
+
     elif user_input == "bye":
         return "Goodbye! Have a nice day"
- 
+
     else:
         return "I don't understand. Type 'help'."
- 
- 
+
 # ------------------------------
 # Startup Menu
 print("🤖 Welcome to Smart Chatbot")
 print("Type 'help' to see options\n")
- 
+
 # Chat loop
 while True:
     user = input("You: ")
- 
+
+    # Log user message
+    log_message("You", user)
+
     if user.lower() == "exit":
-        print("Bot: Goodbye 👋")
+        bot_reply = "Goodbye 👋"
+        print("Bot:", bot_reply)
+        log_message("Bot", bot_reply)
         break
- 
+
     reply = chatbot_response(user)
+
+    # Log bot reply
+    log_message("Bot", reply)
+
     print("Bot:", reply)
- 
