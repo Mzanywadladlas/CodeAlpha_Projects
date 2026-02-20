@@ -1,0 +1,8 @@
+[2026-02-18 09:01:54] You: hello
+[2026-02-18 09:01:54] Bot: Hi there!
+[2026-02-18 09:02:08] You: help
+[2026-02-18 09:02:08] Bot: Try saying hello, how are you, or bye.
+[2026-02-18 09:02:20] You: how are you
+[2026-02-18 09:02:20] Bot: I'm doing great! Thanks for asking.
+[2026-02-18 09:02:26] You: bye
+[2026-02-18 09:02:26] Bot: Goodbye! Have a nice day.
